@@ -1,0 +1,98 @@
+.back{
+    background-image: url(pro3.jpg);
+    background-size: cover;
+    background-position: ;
+    height: 100vh;
+    
+}
+*{
+    margin: ;
+    padding:;
+    box-sizing: border-box;
+    color:;
+    
+}
+a{
+    color: white;
+text-decoration: none !important;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    background-color:  rgba(156, 151, 151, 0.747);
+    pad: 20px;
+    margin-left: 60px;
+    margin-right: 60px;
+    border-radius: 30px;
+    align-items: center;
+    color: white;
+    text-decoration: none;
+}
+ul,li {
+    display: flex;
+    gap: 50px;
+    text-decoration: none !important;
+}
+
+.bookicon{
+    background-color: white;
+    border-radius: 30px;
+    color:black;
+    padding: 10px;
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+}
+.icon{
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    gap: 10px;
+    font-size:larger;
+    font-family: unset;
+    font-style: italic;
+}
+.headi{
+    color: white;
+    width: 300px;
+    font-size: 240%;
+    font-weight: lighter;
+    padding-top: 80px;
+    padding-left: 40px;
+}
+p{
+    color: white;
+    font-size:  110%;
+    font-weight: lighter;
+    font-style: ;
+    width: 350px;
+    padding-left:  40px;
+    padding-top:80px ;
+}
+.btn1{
+    padding: 10px;
+    border-radius: 20px;
+    box-shadow: 0 20px 20px black;
+    
+}
+.btn2{
+    padding: 10px;
+    border-radius: 20px;
+    background-color: rgba(158, 156, 156, 0.616);
+    border-color: white;
+
+}
+.but{
+    padding-left: 40px;
+}
+
+img{
+    height: 24%;
+    position: absolute;
+    margin-left: 1100px;
+    border-radius: 20px 20px 30px 30px;
+    width: 13%;
+}

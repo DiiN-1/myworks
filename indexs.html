@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Nduka Ike">
+  <meta name="description" content="Customer Product Designer">
+  <title>Product Customizer</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/fabric@latest/dist/fabric.min.js"></script>
+</head>
+
+<body>
+  <div class="container">
+
+    <header>
+      <h1>Customize Your Product</h1>
+    </header>
+
+    <div class="customizer-section">
+      <!-- Tools Palette -->
+    
+      <div class="tools-palette">
+
+        <!-- Tool buttons -->
+        <section class="button-layout">
+          <button id="addText" class="button-palette" title="Add Text"><img src="imgs/edit.png" alt="edit-icon"></button>
+          <button id="eraser" class="button-palette" title="Delete"><img src="imgs/delete.png" alt="trash-icon"></button>
+
+          <button id="addFrontCard" class="button-palette" title="Front Template"><img src="imgs/letter-f.png" alt="front-card"></button>
+
+          <button id="addBackCard" class="button-palette" title="Back Template"><img src="imgs/letter-b.png" alt="back-card"></button>
+
+          <!-- Get it working -->
+          <button id="addQrCode" class="button-palette" title="Add QR Code"><img src="imgs/qr-code-scan.png" alt="just-work"></button>
+          
+          <!-- Get redo and undo icons -->
+
+          <!-- <button id="redo" class="redo-button"><img src="" alt="redo-icon"></button> 
+          <button id="undo" class="undo-button"><img src="" alt="undo-icon"></button> -->
+
+        </section>
+
+        <div class="gallery">
+
+          <input type="file" id="uploadImage" accept="image/*" class="entry">
+          <button class="file-uploads" title="Upload Image"><img src="imgs/photo.png" alt="" class="file-uploads-img" id="uploadButton"></button>
+          <span id="fileName" hidden></span>
+
+        </div>
+
+
+
+        <!-- Color palette for the cards -->
+        <section class="coloring">
+          <h4>Color palette:</h4>
+          <div class="color-palette">
+            <div class="color-option" style="background-color: #ffff;" data-order="#ffff"></div>
+            <div class="color-option" style="background-color: #000000;" data-order="#000000"></div>
+            <div class="color-option" style="background-color: #FFD700;" data-order="#FFD700"></div>
+            <div class="color-option" style="background-color: #C0C0C0;" data-order="#C0C0C0"></div>
+            <div class="color-option" style="background-color: #E0BFB8;" data-order="#E0BFB8"></div>
+          </div>
+        </section>
+
+
+      </div>
+      
+      <!-- Canvas Area for Product Design -->
+      <div class="canvas-area">
+        <canvas id="designCanvas" width="600" height="400"></canvas>
+      </div>
+
+      <div class="email-section">
+
+        <section class="button-layout-x">
+      
+          <button type="submit" id="sendEmail" class="forward-palette" title="Forward Product Design"><img src="imgs/forward.png" alt=""></button>
+      
+        </section>
+      
+      </div>
+      
+    </div>
+  </div>
+
+  <script src="productFunct.js"></script>
+</body>
+</html>

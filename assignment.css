@@ -1,0 +1,15 @@
+*{
+text-decoration: none;
+}
+.container{
+    display: flex;
+    justify-content: space-between;
+    
+}
+nav ul{
+    display: flex;
+flex-direction: ;
+    gap: 10px;
+    justify-content: right;
+    
+}

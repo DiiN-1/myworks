@@ -1,0 +1,39 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    text-decoration: none;
+    color: white;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+nav ul {
+    display: flex;
+    color: black;
+    justify-content: space-between;
+    align-items: center;
+    width: 60%;
+    padding-right: 50px;
+    padding-top: 20px;
+    list-style: none;
+}
+button{
+    padding: 10px;
+    background-color: darkred;
+    width: 130px;
+    height: 30px;
+    
+}
+img{
+    width: 150px;
+    padding-left: 50px;
+    padding-top: 20px ;
+    border-radius: 100%;
+}
+.container{
+    background-color: blue;
+}

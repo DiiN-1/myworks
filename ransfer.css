@@ -1,0 +1,396 @@
+You said:
+* {
+    margin: 3px;
+}
+
+body{
+    background-color: beige;
+}
+
+    sub{
+        display: none;
+    }
+
+    .info{
+        display: none;
+    }
+
+
+    .Name{
+        display: none;
+    }
+
+    .No{
+        display: none;
+    }
+
+.current{
+    display: none;
+}
+
+.container{
+    max-width: 98vw;
+
+}
+.box{
+    border: 1px solid;
+    text-align: center;
+    height: fit-content;
+    position: relative;
+    border-radius: 20px;
+    border:0px;
+    box-shadow: 1px 1px 1px 1px rgb(155, 155, 143);
+
+    
+}
+.conii, .coniii {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+    gap: 20px;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.second-head{
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.buti, .butii {
+    padding: 10px 25px;
+    font-size: larger;
+    font-weight: 100;
+    border-radius: 30px;
+    margin-bottom: 30px;
+    border: 0px;
+    box-shadow: 1px 1px 1px 1px rgb(155, 155, 143);
+}
+
+.buti {
+    color: white;
+    background-color: black;
+}
+
+.butii {
+    color: rgb(86, 79, 79);
+}
+.logo-con{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+    background-color: gray;
+    height: 130px;
+    list-style-type: none;
+}
+li{
+        list-style-type: none;
+}
+
+.logo{
+    font-size: 35px;
+}
+
+b{
+    color: red;
+}
+input{
+    font-size: larger;
+    padding: 15px;
+    padding-right: 200px;
+    border-radius: 40px;
+    text-align: start;
+}
+
+.box img{
+    width: 150px;
+}
+
+.add{
+    display: flex;
+    justify-content: end;
+    align-items: flex-end;
+    margin-right: 10px;
+    font-size: 20px;
+    font-weight: 1000;
+    width: fit-content;
+    height: fit-content;
+    margin-left: 40px;
+    position: absolute;
+    left: 51%;
+    bottom: 10px;
+}
+.minus{
+
+    color: black;
+    margin-left: 10px;
+    margin-right: 0%;
+    padding: 10px;
+    border-radius:40%   
+
+}
+
+.plus{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    border-radius:40% 40% 40% 40%;
+}
+
+.number{
+    margin: 0px;
+    padding: 10px;
+    border-radius:40%
+}
+
+.imk{
+    width: 150px;
+    height: 150px;
+}
+
+.imgteext{
+    height: 190px;
+    margin: 10px;
+    border-radius: 15px;
+    background-color: rgb(228, 228, 228);
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    position: relative;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+}
+
+.boxbut{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.percent{
+    display: flex;
+    align-items: flex-start;
+    margin-left:10px;
+    margin-bottom: 0%;
+}
+
+.order{
+    background-color: white;
+    padding: 10px;
+    padding-left: 30px;
+    padding-right: 30px;
+    border-radius: 20px;
+    position: absolute;
+    bottom: 20px;
+    left: 240px;
+    
+
+}
+
+.orderi{
+    background-color: white;
+    padding: 10px;
+    padding-left: 30px;
+    padding-right: 30px;
+    border-radius: 20px;
+    position: absolute;
+    bottom: 20px;
+    left: 240px;
+}
+
+small{
+    color: red;
+    background-color: rgb(239, 214, 214);
+}
+
+.avail-able{
+    padding: 15px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border: none;
+    border-radius: 20px;
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+}
+
+.subhead{
+    font-size: 25px;
+    margin: 0%;
+    text-align: start;
+    padding: 10px 10px 0px 10px;
+}
+.price{
+    font-size: large;
+    color: gray;
+    text-align: start;
+    margin: 0%;
+    padding: 10px 10px 0px 10px;
+}
+.pricetag{
+    margin: 0%;
+    text-align: start;
+    font-size: 18px;
+    font-weight: 600; 
+    padding: 10px 10px; 
+    margin-top: 0%;
+}
+
+
+@media (max-width: 650px){
+    .media{
+        background-color: rgb(242, 242, 242);
+        padding: 5px;
+        border-radius: 20px;
+    }
+
+    .container{
+        padding: 10px;
+    }
+    body{
+        background-color: white;
+    }
+
+    .header{
+        display: none;
+    }
+    .avail-able{
+        display: none;
+    }
+
+    nav{
+        display: none; 
+    }
+
+    .imk{
+        width: 70%;
+        height: 85%;
+        object-fit: cover;
+    }
+    
+
+    .imgteext{
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 140px; 
+        height: 90%;
+        margin: 0;
+        border-radius: 15px;
+        margin:10px;
+    }
+
+    .box{
+        display: block; 
+        position: relative;
+        height: 150px;
+        padding-left: 150px;
+        background-color: #f9f9f9; 
+        width: auto;
+    }
+    
+    .subhead{
+        font-size: 20px;
+        width: auto; 
+        margin: 0;
+        padding-bottom: 5px;
+    }
+
+    .percent{
+        display: none;
+    }
+
+    .order, .orderi{
+        position: absolute;
+        left: 160px; 
+    }
+
+
+
+    .add{
+        position: absolute;
+        left :108px;
+        bottom: 6px ;
+    }
+
+    .price{
+        display: none;
+    }
+
+
+    .pricetag{
+        color: rgb(13, 186, 13);
+        width: 100px;
+        height: fit-content;
+        padding-left: 15px;
+    }
+
+    .info{
+        display: block;
+    }
+
+    .Name{
+        display: block;
+        background-color: rgb(239, 235, 235) ;
+        padding: 8px;
+        border-radius: 20px;
+        margin-top: 8px;
+    }
+
+    .No{
+        display: block;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: rgb(239, 235, 235) ;
+        padding: 8px;
+        border-radius: 20px;
+        margin-top: 8px;
+    }
+
+    .Namei, .Noi {
+        font-size: 10px;
+        font-weight: 100;
+        color: gray;
+
+    }
+
+
+    .current{
+        margin-top: 10px;
+        display: block;
+    }
+    
+
+    .addi{
+    display: flex;
+    font-size: 20px;
+    font-weight: 1000;
+    }
+
+    .number{
+        margin-top: 5px;
+    }
+
+    sub{
+        display: none;
+        color: black;
+    }
+}

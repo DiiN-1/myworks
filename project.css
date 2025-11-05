@@ -1,0 +1,32 @@
+body{
+    height: 100vh;
+    display: flex;
+    align-items: centerxx
+.container{
+    width: 350px;
+    border: solid 2px white;
+    padding: 10px;
+    background-color: antiquewhite ;
+}
+.get{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    opacity: 50%;
+    font-weight: 600;
+    margin: 10px 0;
+    
+
+}
+input, button{
+    padding: 10px;
+    
+}
+hr {
+    margin: 10px;
+}
+a{
+    text-decoration: none;
+}
+img{
+    width: 40px;
+    vertical-align: middle ;
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="align.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+    <nav>
+        <div class="logo-con">
+            <a href="#" class="logo">loopie</a>
+        </div>
+        <ul id="nav-list">
+            <li><a href="#">Home</a></li>
+             <li><a href="#">Blog</a></li> 
+             <li><a href="#">Contact</a></li>
+              <li><a href="#">Product</a></li>
+               <li><a href="#">Services</a></li>
+                <li><a href="#">Product</a]></li>
+        </ul>
+       <div class="menu-icon" onclick="toggler()">
+        <i class="fa-solid fa-bars"></i>
+       </div>
+        
+    </nav>
+
+    <div class="hero">
+        <div class="hero-text">
+            <h1>Welcome to loopie</h1>
+            <p>Your one-stop solution for all things tech!</p>
+        </div>
+
+     
+            <img src="Screenshot_4-8-2025_22040_lisapnutrition.com.jpeg" alt="">
+       
+    </div>
+
+
+    <script>
+        const navLinks = document.getElementById('nav-list');
+        navLinks.style.maxHeight = "0px";
+
+        function toggler{
+            if (navLinks.style.maxHeight ==="0px"){
+                navLinks.style.maxHeight ="300px";
+            }else{
+                navLinks.style.maxHeight = "0px";
+            }
+
+        }
+    </script>
+
+    
+</body>
+</html>
